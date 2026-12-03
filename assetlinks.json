@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.shimmering_fudge_9534e0.twa",
+        "sha256_cert_fingerprints": ["C7:B2:09:29:81:92:EC:AC:EA:07:8A:C3:E9:43:AC:05:CC:36:A5:08:36:AD:8A:7B:95:3E:87:80:AB:D0:11:72"]
+      }
+    }]
